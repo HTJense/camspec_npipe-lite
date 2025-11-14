@@ -4,7 +4,24 @@ See our paper [on arxiv](https://arxiv.org/abs/2510.09430).
 
 # Installation
 
-To install the likelihood, clone the repository, and `pip install` it. You can install the data via `cobaya-install`.
+Step 1. Clone the repository:
+
+```
+  git clone https://github.com/HTJense/camspec_npipe-lite.git
+```
+
+Step 2. Install the likelihood:
+
+```
+  cd camspec_npipe-lite/
+  pip install .
+```
+
+Step 3. Install the data:
+
+```
+  cobaya-install camspec_npipe_lite
+```
 
 # Usage
 
