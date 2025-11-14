@@ -15,7 +15,7 @@ class planck_Camspec_NPIPE_lite(InstallableLikelihood):
     data_folder: str = "Camspec_NPIPE_lite"
 
     install_options: dict = {
-        "download_url": "https://github.com/HTJense/camspec_npipe-lite/blob/master/data/CamSpec_NPIPE_cmb_sacc.fits",
+        "download_url": "HTJense/camspec_npipe-lite/releases/download/v1.0/CamSpec_NPIPE_cmb_sacc.tar.gz",
         "data_path": "Camspec_NPIPE_lite"
     }
 
