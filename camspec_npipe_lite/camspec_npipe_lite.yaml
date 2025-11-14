@@ -1,0 +1,46 @@
+input_file: NPIPE_cmb_sacc.fits
+data_folder: CamSpecCMBOnly
+version: v1.0
+
+ell_cuts:
+  TT: [30, 2500]
+  TE: [30, 2000]
+  EE: [30, 2000]
+
+lmax_theory: null
+
+params:
+  A_planck:
+    prior:
+      dist: norm
+      loc: 1.0
+      scale: 0.0025
+    ref:
+      dist: norm
+      loc: 1.0
+      scale: 0.002
+    proposal: 0.005
+    latex: y_{\rm cal}
+    renames: calPlanck
+  calTE:
+    prior:
+      dist: norm
+      loc: 1.0
+      scale: 0.01
+    ref:
+      dist: norm
+      loc: 1.0
+      scale: 0.01
+    proposal: 0.01
+    latex: c_{TE}
+  calEE:
+    prior:
+      dist: norm
+      loc: 1.0
+      scale: 0.01
+    ref:
+      dist: norm
+      loc: 1.0
+      scale: 0.01
+    proposal: 0.01
+    latex: c_{EE}
