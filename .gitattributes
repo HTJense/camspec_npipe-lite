@@ -1,0 +1,1 @@
+data/CamSpec_NPIPE_cmb_sacc.fits filter=lfs diff=lfs merge=lfs -text
