@@ -1,6 +1,4 @@
-input_file: NPIPE_cmb_sacc.fits
-data_folder: CamSpecCMBOnly
-version: v1.0
+input_file: CamSpec_NPIPE_cmb_sacc.fits
 
 ell_cuts:
   TT: [30, 2500]
