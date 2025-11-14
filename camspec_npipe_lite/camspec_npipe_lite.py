@@ -1,10 +1,10 @@
 import os
 import numpy as np
 from typing import Optional
-from cobaya.likelihood import Likelihood
+from cobaya.likelihoods.base_classes import InstallableLikelihood
 
 
-class planck_Camspec_NPIPE_lite(Likelihood):
+class planck_Camspec_NPIPE_lite(InstallableLikelihood):
     """
     Likelihood for CamSpec-NPIPE foreground-marginalized (cmb-only).
 
@@ -13,7 +13,11 @@ class planck_Camspec_NPIPE_lite(Likelihood):
     file_base_name: str = "CamSpec_NPIPE_cmb_sacc"
     input_file: str = f"{file_base_name}.fits"
     data_folder: str = "Camspec_NPIPE_lite"
-    version: str = "v1.0"
+
+    install_options: dict = {
+        "download_url": "https://github.com/HTJense/camspec_npipe-lite/blob/master/data/CamSpec_NPIPE_cmb_sacc.fits",
+        "data_path": "Camspec_NPIPE_lite"
+    }
 
     ell_cuts: dict = {
         "TT": [30, 2500],
@@ -35,7 +39,7 @@ class planck_Camspec_NPIPE_lite(Likelihood):
                 self.data_folder)
 
         import sacc
-        input_filename = os.path.join(self.data_folder, self.version, self.input_file)
+        input_filename = os.path.join(self.data_folder, self.input_file)
         self.log.debug(f"Searching for data in {input_filename}.")
 
         input_file = sacc.Sacc.load_fits(input_filename)
